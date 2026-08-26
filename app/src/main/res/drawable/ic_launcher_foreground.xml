@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 闹钟主体 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28m-22,0a22,22 0,1 1,44 0a22,22 0,1 1,-44 0" />
+    <!-- 时针 -->
+    <path
+        android:fillColor="#FF6200EE"
+        android:pathData="M54,30L54,52L68,52L68,56L50,56L50,30Z" />
+    <!-- 顶部铃铛 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,16L44,22M70,16L64,22"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+    <!-- 底部支脚 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,74L34,82M68,74L74,82"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+</vector>
